@@ -68,6 +68,15 @@ if (window.location.hash) {
         }
 </style>
 
+#### Academic Leadership
+<p style="margin-bottom: 20px;"></p>
+<ol class="custom-list">
+    <li>Special Session on Cryptography, Elliptic Curves, and Dynamics, The 70th Annual Meeting of the Australian Mathematical Society. Co-organizer, jointly with <a href="https://k-miran.github.io/">Miran Kim</a>, Lasic Latimer, <a href="https://cy2sec.comm.eng.osaka-u.ac.jp/miyaji-lab/member/miyaji.html">Atsuko Miyaji</a>, and <a href="https://proffelsen.github.io/">Pieter Roffelsen</a>.</li>
+    <li>The 32nd Australasian Conference on Information Security and Privacy (ACISP 2027). Program Committee Member.</li>
+</ol>
+
+<hr style="width: 100%; margin-top: 30px; margin-bottom: 30px;"/>
+
 #### Academic Visits
 <p style="margin-bottom: 20px;"></p>
 <ol class="custom-list">
@@ -80,9 +89,14 @@ if (window.location.hash) {
 <hr style="width: 100%; margin-top: 30px; margin-bottom: 30px;"/>
 
 #### Presentations 
--- Some of the conference talks were delivered by co-authors.
+-- Some of the conference talks were delivered by co-authors or alternate presenters.
 
 <ol class="custom-list">
+    <li>Opening lecture in a research lecture series on our polynomial-time algorithm for finite group isomorphism, online, Nov. 20, 2026. (See our <a href="https://group-iso.github.io/">dedicated website</a>!)</li>
+    <li>Contributed talk at the 1st ACM Conference on Post-Quantum and Quantum-based Security (ACM PQQS 2026), San Jose, Nov. 2, 2026.</li>
+    <li>Invited talk at the Cybersecurity Seminar, Monash University, Melbourne, Jul. 7, 2026.</li>
+    <li>Contributed talk at the 53rd EATCS International Colloquium on Automata, Languages, and Programming (ICALP), London, Jul. 7, 2026.</li>
+    <li>Contributed talk at the 24th International Conference on Applied Cryptography and Network Security (ACNS), Stony Brook, Jun. 22, 2026.</li>
     <li>Contributed talk at the 17th Innovations in Theoretical Computer Science Conference (ITCS), Milan, Jan. 30, 2026.</li>
     <li>Contributed talk at the 69th Annual Meeting of the Australian Mathematical Society, Melbourne, Dec. 9, 2025.</li>
     <li>Invited talk at the 1st international workshop of Cryptography for Real-World Assets affiliated with Asiacrypt 2025, Melbourne, Dec. 8, 2025. (Honored with the Distinguished Talk Award!)</li>
@@ -102,11 +116,11 @@ if (window.location.hash) {
     <li>Contributed talk at the 44th Australasian Combinatorics Conference, online, Dec. 12, 2022.</li>
 </ol>
 
+<!-- %%%%%%%%%%TO BE UPDATED%%%%%%%%%% -->
+<!-- 
 <hr id="publications" style="width: 100%; margin-top: 30px; margin-bottom: 30px;"/>
-
 #### Publications
 -- Authors are listed in alphabetical order, unless specified otherwise.
-
 <ol class="custom-list" style="text-align: justify;">
     <li>Dung Hoang Duong, Youming Qiao, and Chuanqi Zhang. Diffie–Hellman key exchange from commutativity to group laws. In <em>17th Innovations in Theoretical Computer Science Conference (ITCS 2026)</em>. Schloss-Dagstuhl-Leibniz Zentrum für Informatik, 2026. <a href="#" class="bibTeXLink" data-content-id="content6">[BibTeX]</a></li>
     <li>Yinan Li, Youming Qiao, Avi Wigderson, Yuval Wigderson, and Chuanqi Zhang. On linear-algebraic notions of expansion. <em>Theory of Computing</em>, 21(1):1–28, 2025. <a href="#" class="bibTeXLink" data-content-id="content2">[BibTeX]</a></li>
@@ -115,12 +129,11 @@ if (window.location.hash) {
     <li>Zhili Chen, Joshua A Grochow, Youming Qiao, Gang Tang, and Chuanqi Zhang. On the complexity of isomorphism problems for tensors, groups, and polynomials III: Actions by classical groups. In <em>15th Innovations in Theoretical Computer Science Conference (ITCS 2024)</em>. Schloss-Dagstuhl-Leibniz Zentrum für Informatik, 2024. To appear in Computational Complexity. <a href="#" class="bibTeXLink" data-content-id="content3">[BibTeX]</a></li>
     <li>Yinan Li, Youming Qiao, Avi Wigderson, Yuval Wigderson, and Chuanqi Zhang. Connections between graphs and matrix spaces. <em>Israel Journal of Mathematics</em>, 256(2):513–580, 2023. <a href="#" class="bibTeXLink" data-content-id="content1">[BibTeX]</a></li>
 </ol>
-
+-->
 <!-- 
 Two more papers in cryptography have been submitted, with more working papers coming out soon!
--->
-
 More working papers are coming out soon!
+-->
 
 <div id="overlay" class="overlay"></div>
 

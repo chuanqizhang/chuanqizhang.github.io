@@ -23,11 +23,12 @@ nav_order: 4
     }
 </style>
 
-#### Co-Lecturer and Unit Coordinator
+#### Co-Lecturer and Coordinator
 
--- Mainly responsible for delivering partial lectures, leading applied sessions, and designing course materials.
+-- Mainly responsible for delivering partial lectures/workshops, leading applied sessions, and designing course materials.
 
 <ol class="custom-list">
+    <li>Introduction to Cryptography for Cybersecurity, Department of Software Systems and Cybersecurity, Monash University, 2026. </li>
     <li>Emerging Topics in Cybersecurity, Department of Software Systems and Cybersecurity, Monash University, 2026. 
     <br>
     <a href="../assets/pdf/teaching/5124week8-1.pdf">[Slides 1]</a>
@@ -45,7 +46,6 @@ nav_order: 4
 
 <!-- <p style="margin-bottom: 20px;"></p> -->
 <ol class="custom-list">
-    <li>Introduction to Cryptography for Cybersecurity, Department of Software Systems and Cybersecurity, Monash University, 2026. </li>
     <li>Theory of Computing Science, School of Computer Science, University of Technology Sydney, 2022-2024. 
     <br>
     <a href="../assets/pdf/teaching/41080week2.pdf">[Slides 1]</a>

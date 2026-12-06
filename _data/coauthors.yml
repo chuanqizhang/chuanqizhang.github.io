@@ -63,3 +63,15 @@
 "brennen":
   - firstname: ["Gavin K."]
     url: https://researchers.mq.edu.au/en/persons/gavin-brennen/
+
+"wang":
+  - firstname: ["Anyu"]
+    url: https://anyu-crypto.github.io/
+
+"steinfeld":
+  - firstname: ["Ron"]
+    url: https://research.monash.edu/en/persons/ron-steinfeld/
+  
+"esgin":
+  - firstname: ["Muhammed F."]
+    url: https://mfesgin.github.io/
